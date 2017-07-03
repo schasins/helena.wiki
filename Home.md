@@ -1,1 +1,1 @@
-Helena wiki
+[[Helena Tips and Tricks|https://github.com/schasins/helena/wiki/Tips-and-Tricks]]
