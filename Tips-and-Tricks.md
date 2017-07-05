@@ -18,4 +18,4 @@ Helena has only been tested on recent versions of Chrome, so you may run into pr
 If you have access to a Mac or Linux operating system, running on these will probably be your best bet.  Although we expect to test and debug Helena on Windows eventually, for now we've focused on Mac and Linux.
 
 #### Ask questions
-When in doubt, get in touch! -- Helena is still new and under development, so there are lots of bugs, but we're happy to help!  We're always looking for new uses that stress our tool, so please contact us when you find problems.  We'll see what we can do to fix your issue.
+When in doubt, get in touch!  Helena is still new and under development, so there are lots of bugs, but we're happy to help!  We're always looking for new uses that stress our tool, so please contact us when you find problems.  We'll see what we can do to fix your issue.
