@@ -1,5 +1,3 @@
-# Helena tips and tricks
-
 Here are a few tips to consider before you start using Helena.  The best way to learn about using Helena is to watch tutorials, but once you've got the basics and want to start writing your own programs, it's helpful to keep these recommendations in mind.
 
 #### Use a fresh Chrome profile
