@@ -7,7 +7,7 @@ Here are directions for making a new Chrome profile: https://support.google.com/
 To make faster, easier-to-debug Helena programs, try to keep them as short as possible.  For example, if you want to scrape a list of search results, don't record yourself executing the search; do the search before you start recording, then bookmark the page of search results, then start your recording there.
 
 #### Open new tabs
-Always open new pages in new tabs when possible.  Helena programs are faster and work better - and sometimes they ''only'' work - when new pages are opened in new tabs.  So remember when clicking on links (or performing other interactions that open new pages) to use your browser's keyboard shortcut for opening in a new tab - `command` for Mac Chrome, `control` for others.
+Always open new pages in new tabs when possible.  Helena programs are faster and work better - and sometimes they _only_ work - when new pages are opened in new tabs.  So remember when clicking on links (or performing other interactions that open new pages) to use your browser's keyboard shortcut for opening in a new tab - `command` for Mac Chrome, `control` for others.
 
 #### Update Chrome
 Helena has only been tested on recent versions of Chrome, so you may run into problems if you try running Helena with an old version.
