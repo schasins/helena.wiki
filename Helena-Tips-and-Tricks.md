@@ -16,7 +16,7 @@ Helena has only been tested on recent versions of Chrome, so you may run into pr
 If you have access to a Mac or Linux operating system, running on these will probably be your best bet.  Although we expect to test and debug Helena on Windows eventually, for now we've focused on Mac and Linux.
 
 #### View output data in Google Sheets
-Unfortunately Excel isn't always great at showing multi-line cells.  Since Helena uses multi-line cells to preserve as much of the original structure of your scraped data as possible, you'll probably see plenty of multi-line cells in your output.  Before you start worrying that your data has disappeared, try using a non-Excel viewer to show your data.
+Unfortunately Excel isn't always great at showing multi-line cells.  Since Helena uses multi-line cells to preserve as much of the original structure of your scraped data as possible, you'll probably see plenty of multi-line cells in your output.  Before you start worrying that your data has disappeared, try using a non-Excel viewer (such as Google Sheets) to show your data.
 
 #### Ask questions
 When in doubt, get in touch!  Helena is still new and under development, so there are lots of bugs, but we're happy to help!  We're always looking for new uses that stress our tool, so please contact us when you find problems.  We'll see what we can do to fix your issue.
