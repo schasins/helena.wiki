@@ -17,3 +17,5 @@ Enable developer mode. If developer mode is not currently enabled, click the tog
 Click the "LOAD UNPACKED" button and select Helena's `src` directory.
 
 You're all set! Helena is installed, and you can click the new icon at the upper right to open the Helena control panel.
+
+See the tutorial (http://helena-lang.org/tutorial) or the Tips and Tricks page (https://github.com/schasins/helena/wiki/Helena-Tips-and-Tricks) for hints to get you started.
