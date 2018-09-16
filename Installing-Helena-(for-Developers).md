@@ -6,6 +6,14 @@ If you already cloned the extension and you forgot to include the `--recursive` 
 
 `git submodule update --init --recursive`
 
-Now we'll tell Chrome where to find the extension.  Follow these instructions to load the extension: [https://developer.chrome.com/extensions/getstarted#unpacked](https://developer.chrome.com/extensions/getstarted#unpacked).  When it comes time to pick a directory, use Helena's `src` directory.
+Now we'll tell Chrome where to find the extension.
 
-You should be all set!
+First let's make a new Chrome profile in which you'll use the extension.  (Other extensions often interfere with Helena, so if you're a Chrome user, you probably don't want to use your own normal Chrome profile.)  Create a new Chrome profile by following the directions here: https://support.google.com/chrome/answer/2364824
+
+In the new Chrome profile, paste chrome://extensions/ into your URL bar to load a page that lists all your extensions.
+
+Enable developer mode. If developer mode is not currently enabled, click the toggle switch next to the text "Developer mode" to turn it on.
+
+Click the "LOAD UNPACKED" button and select Helena's `src` directory.
+
+You're all set! Helena is installed, and you can click the new icon at the upper right to open the Helena control panel.
